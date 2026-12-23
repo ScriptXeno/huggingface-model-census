@@ -1,0 +1,97 @@
+group,licence,models,share_percent,downloads_30_days
+all,none,1501298,57.15,200466260
+all,apache-2.0,574350,21.86,1753008851
+all,mit,190824,7.26,611957829
+all,other,133171,5.07,315561402
+all,creativeml-openrail-m,30357,1.16,7257137
+all,openrail,29069,1.11,3286004
+all,cc-by-nc-4.0,27460,1.05,34997471
+all,openrail++,17023,0.65,10690555
+all,gemma,16906,0.64,20654936
+all,cc-by-4.0,16604,0.63,30944623
+all,llama2,10120,0.39,2949656
+all,llama3,9901,0.38,3732209
+all,llama3.1,9576,0.36,9197368
+all,llama3.2,9035,0.34,6009066
+all,cc-by-nc-sa-4.0,8385,0.32,13250282
+all,unknown,8333,0.32,1321550
+all,bsd-3-clause,5700,0.22,4315075
+all,cc-by-sa-4.0,5126,0.2,3400904
+all,agpl-3.0,3447,0.13,2378757
+all,gpl-3.0,3399,0.13,2521002
+all,cc-by-nc-nd-4.0,1987,0.08,1140591
+all,llama3.3,1981,0.08,2097263
+all,cc,1448,0.06,88779
+all,afl-3.0,1419,0.05,575636
+all,bigscience-bloom-rail-1.0,993,0.04,1514918
+all,bigcode-openrail-m,979,0.04,278939
+all,cc0-1.0,932,0.04,239264
+all,wtfpl,709,0.03,229315
+all,unlicense,673,0.03,51540
+all,openmdw-1.1,605,0.02,3193212
+all,artistic-2.0,534,0.02,55853
+all,bigscience-openrail-m,476,0.02,50135
+all,cc-by-sa-3.0,448,0.02,130947
+all,gpl,334,0.01,11505
+all,apple-amlr,290,0.01,1738982
+all,cdla-permissive-2.0,276,0.01,2528547
+all,cc-by-nc-2.0,265,0.01,95959
+all,cc-by-2.0,196,0.01,7432
+all,cc-by-nd-4.0,192,0.01,27227
+all,mpl-2.0,167,0.01,233859
+all,bsd-2-clause,164,0.01,350997
+all,fair-noncommercial-research-license,162,0.01,33951
+all,bsd,143,0.01,5524
+all,lgpl-3.0,139,0.01,131038
+all,cc-by-3.0,128,0.0,1293
+all,cc-by-nc-3.0,124,0.0,35338
+all,gpl-2.0,123,0.0,4643
+all,odc-by,120,0.0,16658
+all,cc-by-nc-sa-3.0,119,0.0,15646
+1000+ downloads,apache-2.0,29394,48.92,1719656804
+1000+ downloads,none,11245,18.72,172007781
+1000+ downloads,other,7090,11.8,308999347
+1000+ downloads,mit,5430,9.04,604865831
+1000+ downloads,cc-by-nc-4.0,1303,2.17,33185030
+1000+ downloads,gemma,1243,2.07,19025904
+1000+ downloads,llama3.1,589,0.98,8450231
+1000+ downloads,cc-by-4.0,521,0.87,30133628
+1000+ downloads,llama3,457,0.76,3034096
+1000+ downloads,llama2,396,0.66,2341213
+1000+ downloads,creativeml-openrail-m,312,0.52,6583660
+1000+ downloads,cc-by-nc-sa-4.0,304,0.51,12840130
+1000+ downloads,llama3.2,251,0.42,5497432
+1000+ downloads,llama3.3,189,0.31,1888696
+1000+ downloads,openrail++,164,0.27,10213928
+1000+ downloads,cc-by-sa-4.0,161,0.27,3087219
+1000+ downloads,agpl-3.0,136,0.23,2124839
+1000+ downloads,openrail,101,0.17,3138307
+1000+ downloads,unknown,90,0.15,1208157
+1000+ downloads,gpl-3.0,87,0.14,2399203
+1000+ downloads,bsd-3-clause,85,0.14,4178568
+1000+ downloads,openmdw-1.1,81,0.13,3125767
+1000+ downloads,cc-by-nc-nd-4.0,75,0.12,1028463
+1000+ downloads,bigcode-openrail-m,48,0.08,217935
+1000+ downloads,cdla-permissive-2.0,41,0.07,2494228
+1000+ downloads,apple-amlr,37,0.06,1703701
+1000+ downloads,cc0-1.0,23,0.04,194484
+1000+ downloads,bigscience-bloom-rail-1.0,22,0.04,1462018
+1000+ downloads,wtfpl,20,0.03,198161
+10000+ downloads,apache-2.0,5813,54.18,1657679061
+10000+ downloads,other,1396,13.01,293507133
+10000+ downloads,mit,1345,12.53,593476080
+10000+ downloads,none,1221,11.38,149570653
+10000+ downloads,cc-by-nc-4.0,188,1.75,30463921
+10000+ downloads,gemma,154,1.44,16562496
+10000+ downloads,cc-by-4.0,102,0.95,28952782
+10000+ downloads,creativeml-openrail-m,56,0.52,5921814
+10000+ downloads,cc-by-nc-sa-4.0,53,0.49,12193448
+10000+ downloads,llama3.1,46,0.43,7294202
+10000+ downloads,openrail++,41,0.38,9825677
+10000+ downloads,llama3,33,0.31,1939348
+10000+ downloads,llama3.2,32,0.3,5013804
+10000+ downloads,openrail,27,0.25,2926634
+10000+ downloads,openmdw-1.1,27,0.25,2974937
+10000+ downloads,agpl-3.0,26,0.24,1869998
+10000+ downloads,cc-by-sa-4.0,25,0.23,2732701
+10000+ downloads,bsd-3-clause,22,0.21,3949131

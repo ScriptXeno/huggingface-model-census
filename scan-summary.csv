@@ -1,0 +1,64 @@
+group,scanner,verdict,models
+popular,overall,unsafe,8
+popular,overall,suspicious,2
+popular,overall,caution,27
+popular,overall,error,24
+popular,overall,queued,111
+popular,overall,safe,368
+popular,overall,no result,79
+popular,protectAiScan,unsafe,1
+popular,protectAiScan,suspicious,5
+popular,protectAiScan,unscanned,7
+popular,protectAiScan,safe,527
+popular,protectAiScan,no result,79
+popular,avScan,unsafe,3
+popular,avScan,suspicious,3
+popular,avScan,unscanned,88
+popular,avScan,safe,446
+popular,avScan,no result,79
+popular,pickleImportScan,unsafe,4
+popular,pickleImportScan,caution,33
+popular,pickleImportScan,error,24
+popular,pickleImportScan,unscanned,31
+popular,pickleImportScan,safe,448
+popular,pickleImportScan,no result,79
+popular,virusTotalScan,queued,117
+popular,virusTotalScan,unscanned,49
+popular,virusTotalScan,safe,374
+popular,virusTotalScan,no result,79
+popular,jFrogScan,unsafe,1
+popular,jFrogScan,queued,17
+popular,jFrogScan,unscanned,7
+popular,jFrogScan,safe,515
+popular,jFrogScan,no result,79
+random,overall,unsafe,16
+random,overall,suspicious,2
+random,overall,caution,78
+random,overall,error,32
+random,overall,queued,272
+random,overall,safe,120
+random,overall,no result,72
+random,protectAiScan,unsafe,14
+random,protectAiScan,suspicious,3
+random,protectAiScan,unscanned,98
+random,protectAiScan,safe,405
+random,protectAiScan,no result,72
+random,avScan,suspicious,16
+random,avScan,error,2
+random,avScan,unscanned,96
+random,avScan,safe,406
+random,avScan,no result,72
+random,pickleImportScan,unsafe,4
+random,pickleImportScan,caution,89
+random,pickleImportScan,error,30
+random,pickleImportScan,unscanned,89
+random,pickleImportScan,safe,308
+random,pickleImportScan,no result,72
+random,virusTotalScan,queued,376
+random,virusTotalScan,unscanned,21
+random,virusTotalScan,safe,123
+random,virusTotalScan,no result,72
+random,jFrogScan,queued,28
+random,jFrogScan,unscanned,4
+random,jFrogScan,safe,488
+random,jFrogScan,no result,72
